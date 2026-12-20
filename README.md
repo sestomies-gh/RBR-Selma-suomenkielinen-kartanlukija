@@ -10,13 +10,13 @@
 
 ---
 
-# Käyttöönotto tapahtuu 13.12.2026 jäkeen suoraan RFS Launcherista
+# Käyttöönotto tapahtuu 13.12.2026 jäkeen suoraan RSF Launcherista
 
 Varmista että sinulla on asennettu ja päivitetty **RallySimFans Richard Burns Rally** peli RallySimFans.hu -sivulta !
 
 
 1. Lataa **Selma.V3.Finnish.zip**-paketti
-2. Pura zip-paketti pelin alikansioon \codrivers , esim.
+2. Pura zip-paketti pelin alikansioon \codrivers\ , esim.
 
   - C:\Richard Burns Rally\codrivers\
   - D:\RSF_RBR\codrivers\
