@@ -10,45 +10,21 @@
 
 ---
 
-# Asennus
+# Käyttöönotto tapahtuu 13.12.2026 jäkeen suoraan RFS Launcherista
 
-TÄMÄ POISTAA SINUN AIEMMIN KÄYTÖSSÄ OLEVAN KARTTURIN !
-
-*[🎥 Video-ohje asennukseen](https://www.youtube.com/watch?v=_oOwJDfbNAw)*
-
-Varmista että sinulla on asennettuna **RallySimFans Richard Burns Rally**-peli. Tämä on tärkeää ainakin sen suhteen, että pystyt palauttamaan oletuskartanlukijan, jos jokin menee pieleen!
-
-Ääni- ja tarvittavat Nuotti-tiedostot on pakattu erikseen. Tämä siksi, että äänipaketti tarvitaan vain yhden kerran ja itse NOTE-paketeilla valitaan nuottiskaala ja se mitä ääniä käytetään. Nuottiskaalan muuttamiseen riittää NOTEx-paketin vaihto.
-
-1. Tarkista ensin minkä nuottiskaalan haluat ottaa käyttöön *[NUOTTISKAALAT](https://sestomies-gh.github.io/RBR-Selma-suomenkielinen-kartanlukija/web/nuottiskaalat.html)*
-2. Lataa sitä vastaava NOTEx.zip-paketti
-3. Lataa AUDIOS.zip -äänipaketti
-4. Pura molemmat paketit kansioon, johon sinun Richard Burns Rally-peli on asennettu, esimerkiksi:
-
-  - C:\Richard Burns Rally\
-  - D:\RSF_RBR\
+Varmista että sinulla on asennettu ja päivitetty **RallySimFans Richard Burns Rally** peli RallySimFans.hu -sivulta !
 
 
-Pakettien purkaminen varoittaa, että se ylikirjoittaa samannimisiä kansioita ja tiedostoja -> se on oikein ja sinun on se hyväksyttävä !
+1. Lataa **Selma.V3.Finnish.zip**-paketti
+2. Pura zip-paketti pelin alikansioon \codrivers , esim.
 
-Huomaa että Selman äänet toimivat vain, jos pelin Pacenote-kielenä on oletus: ENGLISH
+  - C:\Richard Burns Rally\codrivers\
+  - D:\RSF_RBR\codrivers\
 
-*[ZIP-paketit](https://github.com/sestomies-gh/RBR-Selma-suomenkielinen-kartanlukija/releases)*
+3. Käynnistä RSF Launcher, mene kohtaan Co-Drivers / Kartanlukija
+4. Selma pitäisi nyt löytyä Finnish-otsikon alta -> Valitse itsellesi sopva nuottiskaala ja ota se käyttöön.
 
-# Korjaaminen tai Nuottiskaalan vaihto
-
-1. Lataa ja kopioi AUDIOS- ja/tai NOTEx-paketit uudelleen ja pura ne pelin asennuskansioon
-
-
-# Poisto
-
-*[🎥 Video-ohje poistoon](https://www.youtube.com/watch?v=_oOwJDfbNAw&t=244s)*
-
-Jos jokin menee pieleen tai haluat palauttaa oletuskartturin, pääset aloitustilanteeseen suorittamalla käytössäsi olevan tai uusimman 'Rallysimfans_Installer.exe':n (joka löytyy https://rallysimfans.hu/rbr/ -www-sivuilta). Voit jättää kaikki muuta option valitsematta, mutta kun löydät installerista kohdan 'Pacenote plugin', valitse se.
-
-Toiseksi pitää palauttaa pelin perusääniä Audio-kansioon. Sen voit tehdä purkamalla ZIP-tiedostoista löytyvällä 'Audio_kansion_palautus.zip' -sisällön pelikansioon, samoin kuten Selman käyttöönotossa teit.
-
--> Tuloksena tulee alkuperäinen kartturi. Huomaa että Selman-äänitiedostot jäävät vielä tietokoneellesi. Voit halutessasi poistaa ne tuhoamalla pelin hakemistopolun '\Plugins\Pacenote\sounds\  alta  'SELMA' -nimisen kansion...siis tuhoa vain  *SELMA* -kansio ei muita !!
+Edellisen kartturin palautus tai oletuskartturin käyttöönotto tapahtuu RSF Launcherin toiminnoilla.
 
 ---
 ## 🎧 Tietoa projektista suomeksi ![fi](https://sestomies-gh.github.io/RBR-Selma-suomenkielinen-kartanlukija/web/asset/fi.png)
